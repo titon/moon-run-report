@@ -20,7 +20,7 @@ jobs:
     steps:
       # ...
       - run: moon ci
-      - uses: titon/moon-run-report@v1
+      - uses: titon/moon-run-report@v2
         if: success() || failure()
         with:
           access-token: ${{ secrets.GITHUB_TOKEN }}
@@ -42,7 +42,7 @@ jobs:
     steps:
       # ...
       - run: moon ci
-      - uses: titon/moon-run-report@v1
+      - uses: titon/moon-run-report@v2
         if: success() || failure()
         with:
           access-token: ${{ secrets.GITHUB_TOKEN }}
@@ -88,12 +88,12 @@ An example of the report looks like the following:
 |     | Action                         |  Time | Status  | Info |
 | :-: | :----------------------------- | ----: | :------ | :--- |
 | 🟩  | `SetupNodeToolchain`           |  7.2s | passed  |      |
-| ⬛️ | `SyncNodeProject(types)`       | 2.4ms | skipped |      |
-| ⬛️ | `SyncNodeProject(runtime)`     | 7.1ms | skipped |      |
+| ⬛️  | `SyncNodeProject(types)`       | 2.4ms | skipped |      |
+| ⬛️  | `SyncNodeProject(runtime)`     | 7.1ms | skipped |      |
 | 🟩  | `InstallNodeDeps`              | 18.7s | passed  |      |
 | 🟩  | `RunTarget(types:build)`       |  6.5s | passed  |      |
 | 🟩  | `RunTarget(runtime:build)`     |  6.8s | passed  |      |
-| ⬛️ | `SyncNodeProject(website)`     | 5.2ms | skipped |      |
+| ⬛️  | `SyncNodeProject(website)`     | 5.2ms | skipped |      |
 | 🟩  | `RunTarget(website:typecheck)` | 10.2s | passed  |      |
 | 🟩  | `RunTarget(website:format)`    | 11.9s | passed  |      |
 | 🟩  | `RunTarget(website:test)`      |  1.5s | passed  |      |
