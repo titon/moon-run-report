@@ -1,6 +1,6 @@
 {
-  "name": "@moonrepo/run-report-action",
-  "version": "1.10.0",
+  "name": "moon-run-report",
+  "version": "2.0.0",
   "description": "A GitHub action that reports the run results of `moon ci` to a pull request.",
   "main": "dist/index.js",
   "scripts": {
@@ -13,7 +13,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/moonrepo/run-report-action"
+    "url": "https://github.com/titon/moon-run-report"
   },
   "author": "Miles Johnson",
   "license": "MIT",

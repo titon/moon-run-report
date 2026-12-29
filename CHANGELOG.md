@@ -1,3 +1,8 @@
+# 2.0.0
+
+- Changes for the moonrepo -> Titon rebrand.
+- Renamed to `titon/moon-run-report` from `moonrepo/run-report-action`.
+
 # 1.10.0
 
 - Support moon v2.

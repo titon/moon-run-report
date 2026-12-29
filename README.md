@@ -20,7 +20,7 @@ jobs:
     steps:
       # ...
       - run: moon ci
-      - uses: moonrepo/run-report-action@v1
+      - uses: titon/moon-run-report@v1
         if: success() || failure()
         with:
           access-token: ${{ secrets.GITHUB_TOKEN }}
@@ -42,7 +42,7 @@ jobs:
     steps:
       # ...
       - run: moon ci
-      - uses: moonrepo/run-report-action@v1
+      - uses: titon/moon-run-report@v1
         if: success() || failure()
         with:
           access-token: ${{ secrets.GITHUB_TOKEN }}
